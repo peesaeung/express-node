@@ -10,13 +10,14 @@
     "body-parser": "^2.4.0",
     "express": "^5.3.0",
     "nodemon": "^3.1.14",
-    "prisma": "^7.10.1",
+    "prisma": "^8.0.1",
     "ts-node": "^10.9.2",
     "ts-node-dev": "^2.0.0",
     "typescript": "^7.1.2"
   },
   "resolutions": {
-    "mysql2": "3.26.1"
+    "mysql2": "3.26.1",
+    "tar": "8.2.3"
   },
   "scripts": {
     "dev": "nodemon",
