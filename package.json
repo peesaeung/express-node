@@ -16,7 +16,8 @@
     "typescript": "^7.1.2"
   },
   "resolutions": {
-    "mysql2": "3.26.1"
+    "mysql2": "3.26.1",
+    "tar": "8.2.3"
   },
   "scripts": {
     "dev": "nodemon",
